@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/layout.tsx","./src/context/appcontext.tsx","./src/data/seed.ts","./src/pages/admin.tsx","./src/pages/auditoria.tsx","./src/pages/dashboard.tsx","./src/pages/estoque.tsx","./src/pages/licitacoes.tsx","./src/pages/memorandos.tsx","./src/pages/notificacoes.tsx"],"version":"5.9.3"}
