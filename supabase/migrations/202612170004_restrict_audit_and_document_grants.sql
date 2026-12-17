@@ -1,0 +1,10 @@
+begin;
+revoke all on public.contract_documents from public, anon, authenticated;
+grant select, insert, update, delete on public.contract_documents to authenticated;
+revoke all on public.audit_events from public, anon, authenticated;
+grant select on public.audit_events to authenticated;
+drop policy if exists audit_select on public.audit_logs;
+create policy audit_select on public.audit_logs for select to authenticated using (instituicao_id = public.minha_instituicao_id() and public.meu_role() in ('admin','gestor','auditor'));
+revoke all on public.audit_logs from public, anon, authenticated;
+grant select on public.audit_logs to authenticated;
+commit;
